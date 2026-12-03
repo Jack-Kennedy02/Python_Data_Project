@@ -1,1 +1,6 @@
-/Advanced Python Section
+/Advanced Python Section.DS_Store
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env

@@ -1,4 +1,5 @@
-/Advanced Python Section.DS_Store
+/Advanced Python Section
+.DS_Store
 .vscode/
 .ipynb_checkpoints/
 __pycache__/

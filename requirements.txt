@@ -1,0 +1,6 @@
+pandas
+matplotlib
+seaborn
+adjustText
+datasets
+jupyter
